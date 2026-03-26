@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Profile</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>My Profile</h1>
+
+<div class="profile">
+
+<p>Name: <span id="pname"></span></p>
+<p>Branch: <span id="pbranch"></span></p>
+<p>Year: <span id="pyear"></span></p>
+
+<button onclick="editProfile()">Edit Profile</button>
+
+</div>
+<script>
+
+const user = JSON.parse(localStorage.getItem("user"));
+
+if(user){
+
+document.getElementById("pname").innerText = user.name;
+document.getElementById("pbranch").innerText = user.branch;
+document.getElementById("pyear").innerText = user.year;
+
+}
+
+</script>
+</body>
+</html>

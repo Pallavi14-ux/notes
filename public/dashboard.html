@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+
+<h1 id="welcomeText">Welcome</h1>
+
+<div class="profile-menu">
+
+<img src="https://cdn-icons-png.flaticon.com/512/847/847969.png" class="profile-icon">
+
+<div class="dropdown">
+<a href="profile.html">Edit Profile</a>
+<a href="#">My Downloads</a>
+</div>
+
+</div>
+
+</div>
+
+
+<!-- SEARCH + UPLOAD -->
+
+<div class="actions">
+
+<div class="search-box">
+
+<h3>Search Notes</h3>
+
+<input type="text" placeholder="Search subject or topic">
+
+</div>
+
+
+<div class="upload-box">
+
+<h3>Upload Notes</h3>
+
+<input type="text" id="title" placeholder="Document Title">
+
+<input type="file" id="file">
+
+<button onclick="upload()">Upload</button>
+
+</div>
+
+</div>
+
+
+<!-- NOTES -->
+
+<div class="notes-section">
+
+<h2>Available Notes</h2>
+
+<div id="documents" class="notes-container"></div>
+
+</div>

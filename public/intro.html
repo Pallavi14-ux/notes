@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Notes Sharing Portal</title>
+
+<style>
+
+/* RESET */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* GRADIENT BACKGROUND */
+body{
+background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+display:flex;
+justify-content:center;
+align-items:center;
+min-height:100vh;
+flex-direction:column;
+color:#333;
+padding:20px;
+}
+
+/* HEADER */
+.header-container{
+text-align:center;
+margin-bottom:30px;
+}
+
+.uni-heading{
+color:#003366;
+text-transform:uppercase;
+letter-spacing:2px;
+font-weight:800;
+margin-bottom:5px;
+font-size:1.3rem;
+}
+
+.sub-heading{
+color:#0056b3;
+font-weight:600;
+font-size:1.1rem;
+margin-bottom:5px;
+}
+
+/* CONTENT */
+.content-area{
+text-align:center;
+max-width:800px;
+width:100%;
+}
+
+/* MAIN TITLE */
+.main-title{
+color:#002244;
+font-size:3rem;
+margin-bottom:20px;
+font-weight:800;
+}
+
+/* DESCRIPTION */
+.desc{
+font-size:1.1rem;
+color:#334155;
+margin-bottom:25px;
+}
+
+/* TEAM SECTION */
+.team-section{
+margin-top:20px;
+margin-bottom:30px;
+padding:20px;
+background:rgba(255,255,255,0.2);
+border-radius:15px;
+backdrop-filter:blur(10px);
+}
+
+.team-label{
+font-size:12px;
+text-transform:uppercase;
+color:#64748b;
+font-weight:700;
+margin-bottom:10px;
+letter-spacing:2px;
+}
+
+.team-names{
+font-size:1.1rem;
+color:#003366;
+font-weight:700;
+}
+
+.team-details{
+font-size:1rem;
+color:#475569;
+}
+
+/* LOGO */
+.college-logo{
+width:120px;
+margin:15px 0;
+}
+
+/* BUTTON */
+.enter-btn{
+display:inline-block;
+background:#003366;
+color:#fff;
+padding:15px 50px;
+text-decoration:none;
+border-radius:40px;
+font-weight:700;
+font-size:1.1rem;
+transition:0.3s;
+}
+
+.enter-btn:hover{
+background:#000;
+transform:scale(1.05);
+}
+
+/* ANIMATION */
+.main-title{
+animation:fadeIn 1s ease;
+}
+
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(-20px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="header-container">
+
+<h1 class="uni-heading">Your College Name</h1>
+<p class="sub-heading">Department of Computer Science</p>
+
+<img src="imag/UVCE_logo.jpeg" class="college-logo">
+
+</div>
+
+
+<div class="content-area">
+
+<h1 class="main-title">📚 Notes Sharing Portal</h1>
+
+<p class="desc">
+Upload, search, and access study materials easily.  
+A smart platform for students and teachers to collaborate.
+</p>
+
+<div class="team-section">
+
+<p class="team-label">Project By</p>
+
+<p class="team-names">Your Name</p>
+<p class="team-details">Final Year B.Tech (CSE)</p>
+
+<br>
+
+<p class="team-label">Features</p>
+
+<p class="team-details">
+✔ Upload Notes  
+✔ Search Notes  
+✔ Download Materials  
+✔ Student & Teacher Login  
+</p>
+
+</div>
+
+<a href="index.html" class="enter-btn">Get Started</a>
+
+</div>
+
+</body>
+</html>
